@@ -1,2 +1,0 @@
-# Hostname: server1.team-mga.net
-23.175.40.113:28960
