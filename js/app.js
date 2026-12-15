@@ -35,7 +35,10 @@ const trackerWidget = document.querySelector('#gameTrackerWidget');
 const visitCounter = document.querySelector('#visitCounter strong');
 
 if (visitCounter && location.protocol !== 'file:') {
-  fetch('contador.php', { cache: 'no-store' })
+  const counterUrl = location.hostname === 'team-mga.com'
+    ? 'https://team-mga.net/contador.php'
+    : 'contador.php';
+  fetch(counterUrl, { cache: 'no-store' })
     .then(response => {
       if (!response.ok) throw new Error('Contador no disponible');
       return response.text();
