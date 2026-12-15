@@ -1,0 +1,39 @@
+name: Deploy Cloudflare Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudflare-pages-production
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - name: Verificar acceso a Cloudflare
+        run: |
+          if [[ -z "$CLOUDFLARE_ACCOUNT_ID" || -z "$CLOUDFLARE_API_TOKEN" ]]; then
+            echo "::error::Configurar CLOUDFLARE_ACCOUNT_ID y CLOUDFLARE_API_TOKEN en GitHub Actions."
+            exit 1
+          fi
+      - uses: actions/checkout@v5
+        with:
+          lfs: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar archivos públicos
+        run: |
+          mkdir -p "$RUNNER_TEMP/team-mga-pages"
+          cp index.html reglamento.html favicon* "$RUNNER_TEMP/team-mga-pages/"
+          cp -R assets css js "$RUNNER_TEMP/team-mga-pages/"
+      - name: Publicar team-mga.com
+        run: npx --yes wrangler@4 pages deploy "$RUNNER_TEMP/team-mga-pages" --project-name=team-mga --branch=main
