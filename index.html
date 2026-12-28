@@ -8,9 +8,10 @@
   <title>TEAM MGA | COD4 Multiplayer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Oswald:wght@400;500;600;700&family=Rye&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261022-2">
   <link rel="stylesheet" href="css/revision.css?v=5">
+  <link rel="stylesheet" href="css/impronta.css">
 </head>
 <body>
   <div class="site-shell">
@@ -36,6 +37,8 @@
         <a class="active" href="#inicio"><span>⌂</span> INICIO</a>
         <a href="#servidor"><span>▤</span> SERVIDOR</a>
         <a href="#eventos"><span>◆</span> EVENTOS</a>
+        <a href="#noches-tematicas"><span>☾</span> NOCHES TEMÁTICAS</a>
+        <a href="#trivia"><span>?</span> TRIVIA MGA</a>
         <a href="#mapas"><span>◫</span> MAPAS</a>
         <a href="#staff"><span>✪</span> STAFF</a>
         <a href="#miembros"><span>♟</span> MIEMBROS</a>
@@ -50,13 +53,24 @@
 
     <main class="content">
       <section id="inicio" class="hero" aria-label="Team MGA">
-        <img class="hero-art" src="assets/images/team-mga-portada.png" alt="Call of Duty 4 Modern Warfare — Team MGA. El Server Criollo más importante de América.">
+        <img class="hero-art" src="assets/images/portada-mod.png" alt="Portada del nuevo mod de Team MGA, con dos gauchos en una ciudad al atardecer.">
         <div class="hero-copy">
-          <span class="kicker">CALL OF DUTY 4 · MULTIPLAYER</span>
-          <h1>TEAM <em>MGA</em></h1>
-          <p>EL HONOR Y EL CORAJE</p>
+          <span class="kicker">TEAM MGA / CALL OF DUTY 4</span>
+          <h1>Cimarrones <span>contra</span> <em>Baqueanos</em></h1>
+          <p>Honor y coraje</p>
           <a href="#servidor" class="hero-btn">ENTRAR AL SERVIDOR</a>
         </div>
+      </section>
+
+      <section class="gaucho-factions" aria-label="Facciones del mod">
+        <article class="gaucho-faction cimarrones">
+          <img src="assets/images/galeria-mod-1.png" alt="Gaucho cimarrón de pañuelo rojo y poncho de guarda tejida">
+          <div><h2>Cimarrones</h2><p>Pañuelo rojo, poncho de tierra y facón al cinto.</p></div>
+        </article>
+        <article class="gaucho-faction baqueanos">
+          <img src="assets/images/galeria-mod-4.png" alt="Gaucho baqueano de boina y poncho azul">
+          <div><h2>Baqueanos</h2><p>Boina azul, pañuelo claro y facón al cinto.</p></div>
+        </article>
       </section>
 
       <section id="servidor" class="servers-panel panel">
@@ -104,15 +118,42 @@
             <p>Jugamos fuerte, competimos en serio y cuidamos la comunidad. El Honor y el Coraje son la regla.</p>
             <div class="rules-actions"><a href="reglamento.html">REGLAMENTO OFICIAL</a></div>
           </div>
+          <section class="practical-rules" aria-labelledby="resumenReglas">
+            <div class="practical-rules-head">
+              <div><span class="section-kicker">REGLAMENTO MGA · GUÍA RÁPIDA</span><h3 id="resumenReglas">RESUMEN PRÁCTICO DEL REGLAMENTO</h3></div>
+              <div class="rules-actions"><a href="reglamento.html">VER REGLAMENTO OFICIAL</a></div>
+            </div>
+            <div class="quick-rules-grid">
+              <div><b>FPS</b><span>Máximo 250. El indicador debe estar SIEMPRE visible.</span></div>
+              <div><b>PING</b><span>Máximo 250 ms sostenidos. Los picos ocasionales no implican sanción automática.</span></div>
+              <div><b>CHEATS / HACKS</b><span>Tolerancia cero: aimbot, wallhack, ESP, triggerbot, radar hack y similares.</span></div>
+              <div><b>PROMOD</b><span>No está prohibido por sí mismo; sí cualquier configuración que otorgue ventajas injustas.</span></div>
+              <div><b>SCRIPTS / MACROS</b><span>Prohibidos cuando automaticen acciones o generen ventajas artificiales.</span></div>
+              <div><b>GLITCHES / EXPLOITS</b><span>Prohibido aprovechar bugs, salir del mapa o usar posiciones claramente indebidas.</span></div>
+              <div><b>CAMPING</b><span>Permitido como estrategia. No se admite Spawn Camping deliberado y reiterado.</span></div>
+              <div><b>CONVIVENCIA</b><span>Respeto entre jugadores. No amenazas, acoso, discriminación ni hostigamiento permanente.</span></div>
+              <div><b>SCREENSHOTS MGA</b><span>Pueden realizarse aleatoriamente y sin aviso previo como control administrativo.</span></div>
+              <div><b>SANCIONES</b><span>Criterio progresivo; las infracciones graves pueden recibir sanción inmediata.</span></div>
+            </div>
+            <p class="quick-rules-note">El ingreso y permanencia en el servidor implica la aceptación del Reglamento Oficial MGA.</p>
+          </section>
         </article>
       </section>
 
       <section id="eventos" class="panel events-section" aria-labelledby="eventosTitle">
         <div class="events-head">
-          <span class="section-kicker">AGENDA SEMANAL · TEAM MGA</span>
-          <h2 id="eventosTitle">NOCHES TEMÁTICAS</h2>
-          <p>Tres noches, tres estilos de mapas y una misma comunidad.</p>
+          <h2 id="eventosTitle">EVENTOS</h2>
+          <p>War Navideña · Team MGA vs. BR Cobras · 23 de diciembre de 2026, 21 h</p>
         </div>
+        <figure style="max-width: 480px; margin: 0 auto 24px;">
+          <a href="assets/images/events/war-navidena-2026.png" target="_blank" rel="noopener">
+            <img src="assets/images/events/war-navidena-2026.png" width="900" height="1600" loading="lazy" style="display: block; width: 100%; height: auto;" alt="War Navideña: Team MGA vs. BR Cobras, 23 de diciembre de 2026 a las 21 h. Servidor BR Cobras: 163.176.98.237:23698.">
+          </a>
+        </figure>
+      </section>
+
+      <section id="noches-tematicas" class="panel events-section" aria-labelledby="nochesTitle">
+        <div class="events-head"><h2 id="nochesTitle">NOCHES TEMÁTICAS</h2></div>
         <div class="events-grid">
           <article class="event-card">
             <img src="assets/images/events/lunes-counter-strike.webp?v=20261022-1" alt="Combate táctico en un mapa industrial para el evento de los lunes">
@@ -130,26 +171,6 @@
             <div class="event-copy"><span>VIERNES</span><h3>MAPAS<br>CLÁSICOS</h3><p>Volvemos a los campos de batalla de siempre.</p></div>
           </article>
         </div>
-      </section>
-
-      <section class="panel practical-rules" aria-labelledby="resumenReglas">
-        <div class="practical-rules-head">
-          <div><span class="section-kicker">REGLAMENTO MGA · GUÍA RÁPIDA</span><h2 id="resumenReglas">RESUMEN PRÁCTICO DEL REGLAMENTO</h2></div>
-          <div class="rules-actions"><a href="reglamento.html">VER REGLAMENTO OFICIAL</a></div>
-        </div>
-        <div class="quick-rules-grid">
-          <div><b>FPS</b><span>Máximo 250. El indicador debe estar SIEMPRE visible.</span></div>
-          <div><b>PING</b><span>Máximo 250 ms sostenidos. Los picos ocasionales no implican sanción automática.</span></div>
-          <div><b>CHEATS / HACKS</b><span>Tolerancia cero: aimbot, wallhack, ESP, triggerbot, radar hack y similares.</span></div>
-          <div><b>PROMOD</b><span>No está prohibido por sí mismo; sí cualquier configuración que otorgue ventajas injustas.</span></div>
-          <div><b>SCRIPTS / MACROS</b><span>Prohibidos cuando automaticen acciones o generen ventajas artificiales.</span></div>
-          <div><b>GLITCHES / EXPLOITS</b><span>Prohibido aprovechar bugs, salir del mapa o usar posiciones claramente indebidas.</span></div>
-          <div><b>CAMPING</b><span>Permitido como estrategia. No se admite Spawn Camping deliberado y reiterado.</span></div>
-          <div><b>CONVIVENCIA</b><span>Respeto entre jugadores. No amenazas, acoso, discriminación ni hostigamiento permanente.</span></div>
-          <div><b>SCREENSHOTS MGA</b><span>Pueden realizarse aleatoriamente y sin aviso previo como control administrativo.</span></div>
-          <div><b>SANCIONES</b><span>Criterio progresivo; las infracciones graves pueden recibir sanción inmediata.</span></div>
-        </div>
-        <p class="quick-rules-note">El ingreso y permanencia en el servidor implica la aceptación del Reglamento Oficial MGA.</p>
       </section>
 
       <section class="panel scoring-section" aria-labelledby="tablaPuntuaciones">
@@ -245,20 +266,36 @@
         <figure><img src="assets/images/cod4-amigos-mga-v3.png" alt="COD 4 Amigos: servidores Core, BR Cobras, MGA y Promod VSS"></figure>
       </section>
 
+      <section id="trivia" class="panel events-section" aria-labelledby="triviaTitle">
+        <div class="events-head">
+          <h2 id="triviaTitle">TRIVIA MGA</h2>
+        </div>
+        <a class="hero-btn" href="https://team-mga.com/trivia/">Entrar a la trivia</a>
+        <a class="hero-btn" href="https://team-mga.com/#trivia">Ver resultados en team-mga.com</a>
+        <p id="triviaStatus" role="status">Consultando los resultados…</p>
+        <div id="triviaResults" hidden>
+        <h3>Clasificación</h3>
+        <p>Hora de envío de las respuestas (Argentina)</p>
+        <ol id="triviaRanking"></ol>
+        <h3>Respuestas correctas</h3>
+        <ol id="triviaAnswers"></ol>
+        </div>
+      </section>
+
       <section id="galeria" class="gallery">
         <div class="gallery-head">
           <span class="section-kicker">TEAM MGA · COD4 MP</span>
           <h2>GALERÍA MGA</h2>
         </div>
         <div class="gallery-grid">
-          <figure class="gallery-wide"><img src="assets/images/team-mga-portada.png" alt="Portada Team MGA. El Server Criollo más importante de América."></figure>
-          <figure><img src="assets/images/gallery-emblem-round.png?v=20260825-2" alt="Emblema circular Team MGA Call of Duty 4"></figure>
-          <figure class="gallery-landscape"><img src="assets/images/gallery-gaucho-avp.png?v=20260825-2" alt="Gaucho MGA junto a Predator y Alien"></figure>
-          <figure class="gallery-tall"><img src="assets/images/gallery-gaucho-chase.png?v=20260825-2" alt="Gaucho MGA perseguido por Predator y Alien"></figure>
-          <figure class="gallery-tall"><img src="assets/images/gallery-mga-shield.png?v=20260825-2" alt="Escudo Team MGA COD4 MP"></figure>
-          <figure class="gallery-tall"><img src="assets/images/gallery-mga-skull.png?v=20260825-2" alt="Calavera con boina MGA Call of Duty 4"></figure>
-          <figure class="gallery-square"><img src="assets/images/gaucho-hud.png?v=20260825-2" alt="Gaucho MGA integrado a una escena de juego Call of Duty 4"></figure>
-          <figure class="gallery-landscape"><img src="assets/images/mga-membrete.png?v=20260825-2" alt="Membrete gráfico MGA con gaucho, Predator y Alien"></figure>
+          <figure><img loading="lazy" src="assets/images/galeria-mga/duelo.jpeg" alt="Cimarrón y Baqueano frente a frente al atardecer."></figure>
+          <figure><img loading="lazy" src="assets/images/galeria-mga/baqueano.jpeg" alt="Baqueano en una calle en ruinas."></figure>
+          <figure><img loading="lazy" src="assets/images/galeria-mga/cimarron.jpeg" alt="Cimarrón junto a una barricada en la ciudad."></figure>
+          <figure><img loading="lazy" src="assets/images/galeria-mga/mate.jpeg" alt="Pareja tomando mate en el campo al atardecer."></figure>
+          <figure><img loading="lazy" src="assets/images/galeria-mga/contenedores.jpeg" alt="Escena del mod entre contenedores."></figure>
+          <figure><img loading="lazy" src="assets/images/galeria-mga/galpon.jpeg" alt="Cimarrón y Baqueano en un galpón rural."></figure>
+          <figure><img loading="lazy" src="assets/images/galeria-mga/baile.jpeg" alt="Baile criollo bajo las luces de una peña."></figure>
+          <figure><img loading="lazy" src="assets/images/galeria-mga/kleenex.png" alt="Caja de pañuelos Team MGA: Para llorar la killcam."></figure>
         </div>
       </section>
 
@@ -299,6 +336,7 @@
   </footer>
 
   <div id="toast" role="status" aria-live="polite"></div>
-  <script src="js/app.js?v=servidor-mga-net"></script>
+  <script src="js/app.js?v=moderadores-aquiles-net"></script>
+  <script src="js/trivia-results.js" defer></script>
 </body>
 </html>

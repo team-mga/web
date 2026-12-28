@@ -1,0 +1,86 @@
+:root {
+  --ink: #d4c09b;
+  --hide: #282627;
+  --linen: #f4e2c2;
+  --ochre: #e4af73;
+  --red: #a74635;
+  --blue: #314e66;
+  --seam: #765643;
+  --panel-fill: linear-gradient(110deg, #352219, #482b23);
+  --display: Rye, Georgia, serif;
+  --embroidered: url("../assets/images/guarda-gauchesca.svg");
+}
+
+body, .content { background: var(--ink); color: var(--linen); }
+.sidebar { background: linear-gradient(155deg, #35241b, #201613 72%); border-color: var(--seam); }
+.team-line, .since, .section-kicker { color: var(--ochre); }
+.main-nav a { background: #2a1e19; color: var(--linen); border-color: #634737; }
+.main-nav a.active, .main-nav a:hover { background: #542e25; color: #fff1d7; border-left-color: #dc9668; }
+.menu-btn { background: var(--hide); color: var(--linen); border-color: var(--seam); }
+
+.hero { isolation: isolate; border-bottom: 0; }
+.gaucho-factions::before {
+  content: '';
+  grid-column: 1 / -1;
+  height: 26px;
+  background: var(--embroidered) repeat-x center / auto 26px;
+}
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #160e0be8, #160e0b60 42%, transparent 68%);
+  pointer-events: none;
+}
+.hero .hero-copy { display: block; left: 5%; bottom: 12%; width: 42%; }
+.hero-copy .kicker { color: var(--ochre); letter-spacing: .12em; }
+.hero-copy h1 {
+  color: var(--linen);
+  font: normal clamp(1.75rem, 4vw, 5rem)/1.06 var(--display);
+  letter-spacing: -.035em;
+  text-shadow: 0 3px 12px #160e0b;
+}
+.hero-copy h1 span { display: block; color: var(--ochre); font-size: .34em; letter-spacing: .16em; text-transform: uppercase; margin: .45em 0; }
+.hero-copy h1 em { color: #f2c68e; }
+.hero-copy p { color: var(--linen); letter-spacing: .15em; }
+.hero-btn, .rules-actions a { background: #713d2d; border: 1px solid #ba8864; color: #fff1d7; }
+
+.gaucho-factions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 14px;
+}
+.gaucho-faction { position: relative; isolation: isolate; overflow: hidden; background: var(--hide); border: 1px solid var(--seam); }
+.gaucho-faction img { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; }
+.gaucho-faction div { padding: 15px 20px 19px; border-top: 5px solid var(--red); background: var(--panel-fill); }
+.gaucho-faction.baqueanos div { border-color: #7290aa; }
+.gaucho-faction h2 { margin: 0 0 5px; font: normal clamp(1.4rem, 3vw, 2.4rem)/1.1 var(--display); }
+.gaucho-faction p { margin: 0; color: #ecd9bb; }
+
+.panel, .site-footer, #galeria, .gallery-grid figure {
+  background: var(--panel-fill);
+  border-color: var(--seam);
+}
+.rules-panel, .server-entry, .score-card, .quick-rules-grid > div,
+.member-list div, .cod4-amigos-servers > div, .gametracker-widget,
+.gametracker-placeholder {
+  background: var(--panel-fill);
+}
+.panel h2, .gallery-head h2, #resumenReglas { font-family: var(--display); font-weight: 400; color: var(--linen); letter-spacing: .01em; }
+.gallery-head .section-kicker { color: var(--ochre); }
+.rules-panel > .practical-rules { grid-column: 1 / -1; min-width: 0; margin: 20px 0 0; padding: 20px 0 0; border-top: 1px dashed #ac886a; }
+.panel p, .footer-credits { color: #ddc6a7; }
+.trivia-heading, #trivia li { color: var(--linen); }
+#eventos, #noches-tematicas, #trivia, .site-footer { border-top: 8px solid transparent; border-image: var(--embroidered) 20 0 repeat; }
+.gallery-grid figure { min-height: 0; }
+.server-entry .server-main strong { color: var(--ochre); }
+a:focus-visible, button:focus-visible { outline: 2px solid #f6c88d; outline-offset: 3px; }
+
+@media (max-width: 700px) {
+  .hero:has(.hero-art[src$="portada-mod.png"]) { aspect-ratio: auto; }
+  .hero::after { display: none; }
+  .hero .hero-copy { position: relative; left: auto; bottom: auto; width: auto; padding: 16px 20px 22px; background: var(--hide); }
+  .hero-copy h1 { font-size: clamp(2rem, 8vw, 3.5rem); }
+  .gaucho-factions { grid-template-columns: 1fr; }
+}
