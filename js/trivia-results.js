@@ -16,6 +16,9 @@ async function showTriviaResults() {
     }
     if (!response.ok) throw Error('Resultados no disponibles');
     const { edition, closesAt, ranking, questions } = await response.json();
+    document.getElementById('triviaMedal').hidden = !(
+      edition === 'Primera trivia Team-MGA' && ranking[0]?.nick === '|MGA|ElMagnifico'
+    );
     status.textContent = closesAt
       ? `${edition} · Cierre: ${closingDate.format(new Date(closesAt))} (Argentina)`
       : edition;

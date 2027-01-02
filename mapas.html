@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapas del servidor | Team MGA</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Rye&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/impronta.css?v=medalla">
+  <link rel="stylesheet" href="css/mapas.css">
+  <script src="js/map-names.js?v=ffa-geometric" defer></script>
+  <script src="js/rotacion.js?v=ffa21" defer></script>
+  <script src="js/mapas.js?v=ffa" defer></script>
+</head>
+<body class="map-catalog">
+  <main class="panel">
+    <header>
+      <a href="index.html#mapas"><img width="175" src="assets/images/team-mga-logo-maestro.png" alt="Team MGA"></a>
+      <h1>Mapas del servidor</h1>
+      <a class="hero-btn" href="index.html#mapas">Volver a la web</a>
+    </header>
+    <div class="map-tools">
+      <input id="search" type="search" aria-label="Buscar mapa" placeholder="Buscar mapa por nombre">
+      <label><input type="checkbox" id="rotation"> Solo en rotación</label>
+      <span id="count" role="status"></span>
+    </div>
+    <div id="cards"></div>
+    <p class="map-source">Imágenes de COD4, de los archivos del servidor y de <a href="https://cotclan.com.br/mapas/">COT Clan</a>.</p>
+  </main>
+  <dialog aria-labelledby="mapName">
+    <div class="map-title"><h2 id="mapName"></h2><button class="hero-btn" autofocus>Cerrar</button></div>
+    <img alt="">
+  </dialog>
+</body>
+</html>
