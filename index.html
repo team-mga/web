@@ -11,7 +11,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Oswald:wght@400;500;600;700&family=Rye&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=20261022-2">
   <link rel="stylesheet" href="css/revision.css?v=5">
-  <link rel="stylesheet" href="css/impronta.css">
+  <link rel="stylesheet" href="css/impronta.css?v=medalla">
+  <link rel="stylesheet" href="css/mapas.css">
 </head>
 <body>
   <div class="site-shell">
@@ -87,7 +88,8 @@
         <article id="mapas" class="panel maps-panel">
           <h2>⊕ &nbsp; MAPAS EN ROTACIÓN</h2>
           <div id="mapList" class="map-list"></div>
-          <div class="gametype">Modo destacado: S&amp;D</div>
+          <div class="gametype">Modo de rotación: FFA</div>
+          <a class="hero-btn map-catalog-link" href="mapas.html">Ver imágenes de los mapas</a>
         </article>
 
         <article id="staff" class="panel staff-panel">
@@ -274,9 +276,15 @@
         <a class="hero-btn" href="https://team-mga.com/#trivia">Ver resultados en team-mga.com</a>
         <p id="triviaStatus" role="status">Consultando los resultados…</p>
         <div id="triviaResults" hidden>
-        <h3>Clasificación</h3>
-        <p>Hora de envío de las respuestas (Argentina)</p>
-        <ol id="triviaRanking"></ol>
+        <div class="trivia-classification">
+          <div>
+            <h3>Clasificación</h3>
+            <p>Hora de envío de las respuestas (Argentina)</p>
+            <ol id="triviaRanking"></ol>
+          </div>
+          <img id="triviaMedal" hidden width="210" src="assets/images/trivia-el-magnifico-2026-12.png"
+               alt="El Magnífico, ganador de la Trivia MGA de diciembre de 2026">
+        </div>
         <h3>Respuestas correctas</h3>
         <ol id="triviaAnswers"></ol>
         </div>
@@ -336,7 +344,9 @@
   </footer>
 
   <div id="toast" role="status" aria-live="polite"></div>
-  <script src="js/app.js?v=moderadores-aquiles-net"></script>
-  <script src="js/trivia-results.js" defer></script>
+  <script src="js/map-names.js?v=ffa-geometric"></script>
+  <script src="js/rotacion.js?v=ffa21"></script>
+  <script src="js/app.js?v=mapas-ffa-net"></script>
+  <script src="js/trivia-results.js?v=medalla" defer></script>
 </body>
 </html>
